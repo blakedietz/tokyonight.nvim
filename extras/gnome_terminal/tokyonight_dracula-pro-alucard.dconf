@@ -1,0 +1,18 @@
+# Import this theme as follows:
+# 1. Create a new profile for GNOME Terminal
+# 2. Copy the UUID of the new profile (bottom right corner of the preferences window)
+# 3. Replace <PROFILE_UUID> below with the copied UUID
+# 4. Execute `dconf load /org/gnome/terminal/legacy/profiles:/ < tokyonight_dracula-pro-alucard.dconf`
+
+[:<PROFILE_UUID>]
+background-color='rgb(245, 245, 245)'
+cursor-background-color='rgb(31, 31, 31)'
+cursor-colors-set=true
+cursor-foreground-color='rgb(245, 245, 245)'
+foreground-color='rgb(31, 31, 31)'
+highlight-background-color='rgb(31, 31, 31)'
+highlight-colors-set=true
+highlight-foreground-color='rgb(245, 245, 245)'
+palette=['rgb(207, 207, 222)', 'rgb(203, 58, 42)', 'rgb(20, 113, 10)', 'rgb(132, 110, 21)', 'rgb(100, 74, 201)', 'rgb(163, 20, 77)', 'rgb(3, 106, 150)', 'rgb(31, 31, 31)', 'rgb(207, 207, 222)', 'rgb(203, 58, 42)', 'rgb(20, 113, 10)', 'rgb(132, 110, 21)', 'rgb(100, 74, 201)', 'rgb(163, 20, 77)', 'rgb(3, 106, 150)', 'rgb(31, 31, 31)']
+use-theme-colors=false
+visible-name='Tokyo Night Dracula Pro Alucard'

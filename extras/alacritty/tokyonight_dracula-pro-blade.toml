@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# TokyoNight Alacritty Colors
+# Theme: Tokyo Night Dracula Pro Blade
+# Upstream: https://github.com/folke/tokyonight.nvim/raw/main/extras/alacritty/tokyonight_dracula-pro-blade.toml
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#212C2A'
+foreground = '#F8F8F2'
+
+# Normal colors
+[colors.normal]
+black = '#1a2322'
+red = '#FF9580'
+green = '#8AFF80'
+yellow = '#FFFF80'
+blue = '#9580FF'
+magenta = '#FF80BF'
+cyan = '#80FFEA'
+white = '#C6C6C2'
+
+# Bright colors
+[colors.bright]
+black = '#415854'
+red = '#ffaa9b'
+green = '#d3ffd1'
+yellow = '#ffffff'
+blue = '#a291ff'
+magenta = '#ff98c9'
+cyan = '#defff8'
+white = '#F8F8F2'

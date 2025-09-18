@@ -1,0 +1,22 @@
+// Tokyonight Zellij Colors
+// Add this file to your `CONFIG_DIR/themes` directory as described here:
+// https://zellij.dev/documentation/themes#getting-zellij-to-pick-up-the-theme
+
+themes {
+    tokyonight_dracula-pro-buffy {
+        fg "#F8F8F2"
+        bg "#332935"
+        // Black should match the terminal background color
+        // This ensures the top and bottom bars are transparent
+        black "#2A212C"
+        red "#FF9580"
+        green "#8AFF80"
+        yellow "#FFFF80"
+        blue "#9580FF"
+        magenta "#FF80BF"
+        cyan "#80FFEA"
+        white "#C6C6C2"
+        orange "#FFCA80"
+    }
+}
+

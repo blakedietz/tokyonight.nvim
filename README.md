@@ -215,6 +215,15 @@ colorscheme tokyonight-night
 colorscheme tokyonight-storm
 colorscheme tokyonight-day
 colorscheme tokyonight-moon
+
+" Dracula Pro variants
+colorscheme tokyonight-dracula-pro
+colorscheme tokyonight-dracula-pro-blade
+colorscheme tokyonight-dracula-pro-buffy
+colorscheme tokyonight-dracula-pro-lincoln
+colorscheme tokyonight-dracula-pro-morbius
+colorscheme tokyonight-dracula-pro-van-helsing
+colorscheme tokyonight-dracula-pro-alucard
 ```
 
 Some plugins need extra configuration to work with **TokyoNight**.
@@ -261,7 +270,9 @@ let g:lightline = {'colorscheme': 'tokyonight'}
 > Set the configuration **BEFORE** loading the color scheme with `colorscheme tokyonight`.
 
 The theme offers four styles: [storm](#storm), [moon](#moon), [night](#night),
-and [day](#day).
+and [day](#day), plus seven Dracula Pro variants: dracula-pro, dracula-pro-blade, 
+dracula-pro-buffy, dracula-pro-lincoln, dracula-pro-morbius, dracula-pro-van-helsing, 
+and dracula-pro-alucard.
 
 The [day](#day) style is used when `{ style = "day" }` is passed to
 `setup(options)` or when `vim.o.background = "light"`.
@@ -279,7 +290,7 @@ unless `setup` is explicitly called.
 ---@field on_colors fun(colors: ColorScheme)
 ---@field on_highlights fun(highlights: tokyonight.Highlights, colors: ColorScheme)
 M.defaults = {
-  style = "moon", -- The theme comes in three styles, `storm`, a darker variant `night` and `day`
+  style = "moon", -- The theme comes in three styles, `storm`, a darker variant `night` and `day`, plus Dracula Pro variants: `dracula-pro`, `dracula-pro-blade`, `dracula-pro-buffy`, `dracula-pro-lincoln`, `dracula-pro-morbius`, `dracula-pro-van-helsing`, and `dracula-pro-alucard`
   light_style = "day", -- The theme is used when the background is set to light
   transparent = false, -- Enable this to disable setting the background color
   terminal_colors = true, -- Configure the colors used when opening a `:terminal` in Neovim

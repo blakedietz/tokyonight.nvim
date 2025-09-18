@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Tokyo Night Dracula Pro Van Helsing",
+  "colors": {
+    "accent": "#9580FF",
+    "border": "#69cfbe",
+    "borderAccent": "#80FFEA",
+    "borderMuted": "#090a0c",
+    "success": "#66CCBB",
+    "error": "#CC7766",
+    "warning": "#FFFF80",
+    "muted": "#C6C6C2",
+    "dim": "#708CA9",
+    "text": "",
+    "thinkingText": "#708CA9",
+
+    "selectedBg": "#35315b",
+    "userMessageBg": "#090A0C",
+    "userMessageText": "",
+    "customMessageBg": "#090A0C",
+    "customMessageText": "",
+    "customMessageLabel": "#9580FF",
+    "toolPendingBg": "#131518",
+    "toolSuccessBg": "#131518",
+    "toolErrorBg": "#151213",
+    "toolTitle": "",
+    "toolOutput": "#C6C6C2",
+
+    "mdHeading": "#9580FF",
+    "mdLink": "#80FFEA",
+    "mdLinkUrl": "#708CA9",
+    "mdCode": "#9580FF",
+    "mdCodeBlock": "#090A0C",
+    "mdCodeBlockBorder": "#708CA9",
+    "mdQuote": "#708CA9",
+    "mdQuoteBorder": "#708CA9",
+    "mdHr": "#FFCA80",
+    "mdListBullet": "#FFCA80",
+
+    "toolDiffAdded": "#243d25",
+    "toolDiffRemoved": "#3b2825",
+    "toolDiffContext": "#364049",
+
+    "syntaxComment": "#708CA9",
+    "syntaxKeyword": "#9580FF",
+    "syntaxFunction": "#9580FF",
+    "syntaxVariable": "#F8F8F2",
+    "syntaxString": "#8AFF80",
+    "syntaxNumber": "#FFCA80",
+    "syntaxType": "#80FFEA",
+    "syntaxOperator": "#AA99FF",
+    "syntaxPunctuation": "#AA99FF",
+
+    "thinkingOff": "#364049",
+    "thinkingMinimal": "#708CA9",
+    "thinkingLow": "#364049",
+    "thinkingMedium": "#9580FF",
+    "thinkingHigh": "#FF80BF",
+    "thinkingXhigh": "#9580FF",
+
+    "bashMode": "#FFCA80"
+  }
+}

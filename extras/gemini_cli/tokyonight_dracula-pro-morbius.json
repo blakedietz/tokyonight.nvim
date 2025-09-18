@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Night Dracula Pro Morbius",
+  "type": "custom",
+  "text": {
+    "primary": "#F8F8F2",
+    "secondary": "#C6C6C2",
+    "response": "#F8F8F2"
+  },
+  "background": {
+    "primary": "#2C2122",
+    "diff": {
+      "added": "#3d4c33",
+      "removed": "#543733"
+    }
+  },
+  "border": {
+    "default": "#352932",
+    "focused": "#9580FF"
+  },
+  "ui": {
+    "comment": "#A97079",
+    "symbol": "#C6C6C2",
+    "gradient": ["#9580FF", "#FF80BF", "#80FFEA"]
+  },
+  "Background": "#2C2122",
+  "Foreground": "#F8F8F2",
+  "LightBlue": "#80FFEA",
+  "AccentBlue": "#FF80BF",
+  "AccentPurple": "#9580FF",
+  "AccentCyan": "#80FFEA",
+  "AccentGreen": "#FFCA80",
+  "AccentYellow": "#8AFF80",
+  "AccentRed": "#FF9580",
+  "DiffAdded": "#3d4c33",
+  "DiffRemoved": "#543733",
+  "Comment": "#A97079",
+  "Gray": "#C6C6C2",
+  "DarkGray": "#231A1B",
+  "GradientColors": ["#9580FF", "#FF80BF", "#80FFEA"]
+}

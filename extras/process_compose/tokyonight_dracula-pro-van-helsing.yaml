@@ -1,0 +1,36 @@
+style:
+  name: tokyonight_dracula-pro-van-helsing
+  body:
+    fgColor: '#F8F8F2'
+    bgColor: '#090A0C'
+    secondaryTextColor: '#C6C6C2'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#414D58'
+  stat_table:
+    keyFgColor: '#FFFF80'
+    valueFgColor: '#F8F8F2'
+    logoColor: '#FFFF80'
+  proc_table:
+    fgColor: '#9580FF'
+    fgWarning: '#FFFF80'
+    fgPending: '#364049'
+    fgCompleted: '#8AFF80'
+    fgError: '#CC7766'
+    headerFgColor: '#F8F8F2'
+  help:
+    fgColor: '#80FFEA'
+    keyColor: '#F8F8F2'
+    hlColor: '#8AFF80'
+    categoryFgColor: '#AA99FF'
+  dialog:
+    fgColor: '#80FFEA'
+    bgColor: '#090a0c'
+    contrastBgColor: '#0B0D0F'
+    attentionBgColor: '#CC7766'
+    buttonFgColor: '#090a0c'
+    buttonBgColor: '#131518'
+    buttonFocusFgColor: '#090a0c'
+    buttonFocusBgColor: '#9580FF'
+    labelFgColor: '#FFFF80'
+    fieldFgColor: '#090a0c'
+    fieldBgColor: '#364049'

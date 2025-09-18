@@ -1,0 +1,16 @@
+assistant-output-color: "#1F1F1F"
+
+# see the aider extra README for more information about setting the `code-theme`
+# https://github.com/folke/tokyonight.nvim/blob/extras/aider/README.md
+# code-theme: tokyonight-dracula-pro-alucard
+
+completion-menu-color: "#1F1F1F"
+completion-menu-bg-color: "#FFFFFF"
+completion-menu-current-color: "#1F1F1F"
+completion-menu-current-bg-color: "#E8E8E8"
+
+tool-error-color: "#A22E22"
+tool-output-color: "#644AC9"
+tool-warning-color: "#846E15"
+
+user-input-color: "#14710A"

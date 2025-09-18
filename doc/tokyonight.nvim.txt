@@ -309,6 +309,15 @@ USAGE                                      *tokyonight.nvim-tokyo-night-usage*
     colorscheme tokyonight-storm
     colorscheme tokyonight-day
     colorscheme tokyonight-moon
+    
+    " Dracula Pro variants
+    colorscheme tokyonight-dracula-pro
+    colorscheme tokyonight-dracula-pro-blade
+    colorscheme tokyonight-dracula-pro-buffy
+    colorscheme tokyonight-dracula-pro-lincoln
+    colorscheme tokyonight-dracula-pro-morbius
+    colorscheme tokyonight-dracula-pro-van-helsing
+    colorscheme tokyonight-dracula-pro-alucard
 <
 
 Some plugins need extra configuration to work with **TokyoNight**.
@@ -356,7 +365,9 @@ CONFIGURATION                      *tokyonight.nvim-tokyo-night-configuration*
   [!IMPORTANT] Set the configuration **BEFORE** loading the color scheme with
   `colorscheme tokyonight`.
 The theme offers four styles: |tokyonight.nvim-storm|, |tokyonight.nvim-moon|,
-|tokyonight.nvim-night|, and |tokyonight.nvim-day|.
+|tokyonight.nvim-night|, and |tokyonight.nvim-day|, plus seven Dracula Pro variants:
+dracula-pro, dracula-pro-blade, dracula-pro-buffy, dracula-pro-lincoln, 
+dracula-pro-morbius, dracula-pro-van-helsing, and dracula-pro-alucard.
 
 The |tokyonight.nvim-day| style is used when `{ style = "day" }` is passed to
 `setup(options)` or when `vim.o.background = "light"`.

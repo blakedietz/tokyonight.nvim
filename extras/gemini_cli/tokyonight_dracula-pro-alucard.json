@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Night Dracula Pro Alucard",
+  "type": "custom",
+  "text": {
+    "primary": "#1F1F1F",
+    "secondary": "#2C2B31",
+    "response": "#1F1F1F"
+  },
+  "background": {
+    "primary": "#F5F5F5",
+    "diff": {
+      "added": "#bcceba",
+      "removed": "#e0c3c0"
+    }
+  },
+  "border": {
+    "default": "#E8E8E8",
+    "focused": "#644AC9"
+  },
+  "ui": {
+    "comment": "#635D97",
+    "symbol": "#2C2B31",
+    "gradient": ["#644AC9", "#A3144D", "#036A96"]
+  },
+  "Background": "#F5F5F5",
+  "Foreground": "#1F1F1F",
+  "LightBlue": "#036A96",
+  "AccentBlue": "#A3144D",
+  "AccentPurple": "#644AC9",
+  "AccentCyan": "#036A96",
+  "AccentGreen": "#A34D14",
+  "AccentYellow": "#14710A",
+  "AccentRed": "#CB3A2A",
+  "DiffAdded": "#bcceba",
+  "DiffRemoved": "#e0c3c0",
+  "Comment": "#635D97",
+  "Gray": "#2C2B31",
+  "DarkGray": "#FFFFFF",
+  "GradientColors": ["#644AC9", "#A3144D", "#036A96"]
+}

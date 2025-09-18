@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# TokyoNight Alacritty Colors
+# Theme: Tokyo Night Dracula Pro Alucard
+# Upstream: https://github.com/folke/tokyonight.nvim/raw/main/extras/alacritty/tokyonight_dracula-pro-alucard.toml
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#F5F5F5'
+foreground = '#1F1F1F'
+
+# Normal colors
+[colors.normal]
+black = '#c4c4c4'
+red = '#CB3A2A'
+green = '#14710A'
+yellow = '#846E15'
+blue = '#644AC9'
+magenta = '#A3144D'
+cyan = '#036A96'
+white = '#2C2B31'
+
+# Bright colors
+[colors.bright]
+black = '#CFCFDE'
+red = '#ed2f00'
+green = '#107f00'
+yellow = '#947a00'
+blue = '#714eef'
+magenta = '#be0057'
+cyan = '#0077a8'
+white = '#1F1F1F'

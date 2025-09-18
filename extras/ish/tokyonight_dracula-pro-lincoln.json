@@ -1,0 +1,28 @@
+{
+  "name": "Tokyo Night Dracula Pro Lincoln",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#2C2A21",
+    "colorPaletteOverrides": [
+      "#23221a",
+      "#FF9580",
+      "#8AFF80",
+      "#FFFF80",
+      "#9580FF",
+      "#FF80BF",
+      "#80FFEA",
+      "#C6C6C2",
+      "#585441",
+      "#ffaa9b",
+      "#d3ffd1",
+      "#ffffff",
+      "#a291ff",
+      "#ff98c9",
+      "#defff8",
+      "#F8F8F2",
+    ],
+    "cursorColor": "#F8F8F2",
+    "foregroundColor": "#F8F8F2"
+  }
+}
+

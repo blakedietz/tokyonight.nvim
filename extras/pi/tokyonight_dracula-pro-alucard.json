@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Tokyo Night Dracula Pro Alucard",
+  "colors": {
+    "accent": "#644AC9",
+    "border": "#3386a9",
+    "borderAccent": "#036A96",
+    "borderMuted": "#c4c4c4",
+    "success": "#025578",
+    "error": "#A22E22",
+    "warning": "#846E15",
+    "muted": "#2C2B31",
+    "dim": "#635D97",
+    "text": "",
+    "thinkingText": "#635D97",
+
+    "selectedBg": "#b3abd3",
+    "userMessageBg": "#FFFFFF",
+    "userMessageText": "",
+    "customMessageBg": "#FFFFFF",
+    "customMessageText": "",
+    "customMessageLabel": "#644AC9",
+    "toolPendingBg": "#E8E8E8",
+    "toolSuccessBg": "#E8E8E8",
+    "toolErrorBg": "#f1ebea",
+    "toolTitle": "",
+    "toolOutput": "#2C2B31",
+
+    "mdHeading": "#644AC9",
+    "mdLink": "#036A96",
+    "mdLinkUrl": "#635D97",
+    "mdCode": "#644AC9",
+    "mdCodeBlock": "#FFFFFF",
+    "mdCodeBlockBorder": "#635D97",
+    "mdQuote": "#635D97",
+    "mdQuoteBorder": "#635D97",
+    "mdHr": "#A34D14",
+    "mdListBullet": "#A34D14",
+
+    "toolDiffAdded": "#bcceba",
+    "toolDiffRemoved": "#e0c3c0",
+    "toolDiffContext": "#C4C4C4",
+
+    "syntaxComment": "#635D97",
+    "syntaxKeyword": "#644AC9",
+    "syntaxFunction": "#644AC9",
+    "syntaxVariable": "#1F1F1F",
+    "syntaxString": "#14710A",
+    "syntaxNumber": "#A34D14",
+    "syntaxType": "#036A96",
+    "syntaxOperator": "#7862D0",
+    "syntaxPunctuation": "#7862D0",
+
+    "thinkingOff": "#C4C4C4",
+    "thinkingMinimal": "#635D97",
+    "thinkingLow": "#C4C4C4",
+    "thinkingMedium": "#644AC9",
+    "thinkingHigh": "#A3144D",
+    "thinkingXhigh": "#644AC9",
+
+    "bashMode": "#A34D14"
+  }
+}

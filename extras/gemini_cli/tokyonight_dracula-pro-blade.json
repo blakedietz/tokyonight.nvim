@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Night Dracula Pro Blade",
+  "type": "custom",
+  "text": {
+    "primary": "#F8F8F2",
+    "secondary": "#C6C6C2",
+    "response": "#F8F8F2"
+  },
+  "background": {
+    "primary": "#212C2A",
+    "diff": {
+      "added": "#345439",
+      "removed": "#4c3f39"
+    }
+  },
+  "border": {
+    "default": "#2A3633",
+    "focused": "#9580FF"
+  },
+  "ui": {
+    "comment": "#70A99F",
+    "symbol": "#C6C6C2",
+    "gradient": ["#9580FF", "#FF80BF", "#80FFEA"]
+  },
+  "Background": "#212C2A",
+  "Foreground": "#F8F8F2",
+  "LightBlue": "#80FFEA",
+  "AccentBlue": "#FF80BF",
+  "AccentPurple": "#9580FF",
+  "AccentCyan": "#80FFEA",
+  "AccentGreen": "#FFCA80",
+  "AccentYellow": "#8AFF80",
+  "AccentRed": "#FF9580",
+  "DiffAdded": "#345439",
+  "DiffRemoved": "#4c3f39",
+  "Comment": "#70A99F",
+  "Gray": "#C6C6C2",
+  "DarkGray": "#1A2322",
+  "GradientColors": ["#9580FF", "#FF80BF", "#80FFEA"]
+}

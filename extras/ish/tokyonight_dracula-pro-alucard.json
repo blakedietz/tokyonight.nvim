@@ -1,0 +1,28 @@
+{
+  "name": "Tokyo Night Dracula Pro Alucard",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#F5F5F5",
+    "colorPaletteOverrides": [
+      "#c4c4c4",
+      "#CB3A2A",
+      "#14710A",
+      "#846E15",
+      "#644AC9",
+      "#A3144D",
+      "#036A96",
+      "#2C2B31",
+      "#CFCFDE",
+      "#ed2f00",
+      "#107f00",
+      "#947a00",
+      "#714eef",
+      "#be0057",
+      "#0077a8",
+      "#1F1F1F",
+    ],
+    "cursorColor": "#1F1F1F",
+    "foregroundColor": "#1F1F1F"
+  }
+}
+

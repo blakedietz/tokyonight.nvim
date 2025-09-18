@@ -1,0 +1,25 @@
+# Add the following object to your Windows Terminal configuration
+# https://learn.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes#creating-your-own-color-scheme
+{
+    "background": "#F5F5F5",
+    "black": "#c4c4c4",
+    "blue": "#644AC9",
+    "brightBlack": "#CFCFDE",
+    "brightBlue": "#644AC9",
+    "brightCyan": "#036A96",
+    "brightGreen": "#14710A",
+    "brightPurple": "#644AC9",
+    "brightRed": "#CB3A2A",
+    "brightWhite": "#1F1F1F",
+    "brightYellow": "#846E15",
+    "cursorColor": "#1F1F1F",
+    "cyan": "#036A96",
+    "foreground": "#1F1F1F",
+    "green": "#14710A",
+    "name": "Tokyo Night Dracula Pro Alucard",
+    "purple": "#A3144D",
+    "red": "#CB3A2A",
+    "selectionBackground": "#b3abd3",
+    "white": "#2C2B31",
+    "yellow": "#846E15"
+}

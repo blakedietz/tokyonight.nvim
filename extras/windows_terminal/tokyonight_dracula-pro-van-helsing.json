@@ -1,0 +1,25 @@
+# Add the following object to your Windows Terminal configuration
+# https://learn.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes#creating-your-own-color-scheme
+{
+    "background": "#0B0D0F",
+    "black": "#090a0c",
+    "blue": "#9580FF",
+    "brightBlack": "#414D58",
+    "brightBlue": "#9580FF",
+    "brightCyan": "#80FFEA",
+    "brightGreen": "#8AFF80",
+    "brightPurple": "#9580FF",
+    "brightRed": "#FF9580",
+    "brightWhite": "#F8F8F2",
+    "brightYellow": "#FFFF80",
+    "cursorColor": "#F8F8F2",
+    "cyan": "#80FFEA",
+    "foreground": "#F8F8F2",
+    "green": "#8AFF80",
+    "name": "Tokyo Night Dracula Pro Van Helsing",
+    "purple": "#FF80BF",
+    "red": "#FF9580",
+    "selectionBackground": "#35315b",
+    "white": "#C6C6C2",
+    "yellow": "#FFFF80"
+}

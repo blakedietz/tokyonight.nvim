@@ -1,0 +1,45 @@
+[colors]
+foreground = "#F8F8F2"
+background = "#2C2A21"
+cursor_bg = "#F8F8F2"
+cursor_border = "#F8F8F2"
+cursor_fg = "#2C2A21"
+selection_bg = "#494265"
+selection_fg = "#F8F8F2"
+split = "#9580FF"
+compose_cursor = "#FFCA80"
+scrollbar_thumb = "#353329"
+
+ansi = ["#23221a", "#FF9580", "#8AFF80", "#FFFF80", "#9580FF", "#FF80BF", "#80FFEA", "#C6C6C2"]
+brights = ["#585441", "#ffaa9b", "#d3ffd1", "#ffffff", "#a291ff", "#ff98c9", "#defff8", "#F8F8F2"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#23221A"
+background = "#2C2A21"
+
+[colors.tab_bar.active_tab]
+fg_color = "#23221A"
+bg_color = "#9580FF"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#67624C"
+bg_color = "#353329"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#9580FF"
+bg_color = "#353329"
+# intensity = "Bold"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#9580FF"
+bg_color = "#2C2A21"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#9580FF"
+bg_color = "#2C2A21"
+
+[metadata]
+aliases = []
+author = "folke"
+name = "tokyonight_dracula-pro-lincoln"

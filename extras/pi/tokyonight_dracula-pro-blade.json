@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Tokyo Night Dracula Pro Blade",
+  "colors": {
+    "accent": "#9580FF",
+    "border": "#6dd5c4",
+    "borderAccent": "#80FFEA",
+    "borderMuted": "#1a2322",
+    "success": "#66CCBB",
+    "error": "#CC7766",
+    "warning": "#FFFF80",
+    "muted": "#C6C6C2",
+    "dim": "#70A99F",
+    "text": "",
+    "thinkingText": "#70A99F",
+
+    "selectedBg": "#42436b",
+    "userMessageBg": "#1A2322",
+    "userMessageText": "",
+    "customMessageBg": "#1A2322",
+    "customMessageText": "",
+    "customMessageLabel": "#9580FF",
+    "toolPendingBg": "#2A3633",
+    "toolSuccessBg": "#2A3633",
+    "toolErrorBg": "#2a302d",
+    "toolTitle": "",
+    "toolOutput": "#C6C6C2",
+
+    "mdHeading": "#9580FF",
+    "mdLink": "#80FFEA",
+    "mdLinkUrl": "#70A99F",
+    "mdCode": "#9580FF",
+    "mdCodeBlock": "#1A2322",
+    "mdCodeBlockBorder": "#70A99F",
+    "mdQuote": "#70A99F",
+    "mdQuoteBorder": "#70A99F",
+    "mdHr": "#FFCA80",
+    "mdListBullet": "#FFCA80",
+
+    "toolDiffAdded": "#345439",
+    "toolDiffRemoved": "#4c3f39",
+    "toolDiffContext": "#4C6762",
+
+    "syntaxComment": "#70A99F",
+    "syntaxKeyword": "#9580FF",
+    "syntaxFunction": "#9580FF",
+    "syntaxVariable": "#F8F8F2",
+    "syntaxString": "#8AFF80",
+    "syntaxNumber": "#FFCA80",
+    "syntaxType": "#80FFEA",
+    "syntaxOperator": "#AA99FF",
+    "syntaxPunctuation": "#AA99FF",
+
+    "thinkingOff": "#4C6762",
+    "thinkingMinimal": "#70A99F",
+    "thinkingLow": "#4C6762",
+    "thinkingMedium": "#9580FF",
+    "thinkingHigh": "#FF80BF",
+    "thinkingXhigh": "#9580FF",
+
+    "bashMode": "#FFCA80"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Night Dracula Pro",
+  "type": "custom",
+  "text": {
+    "primary": "#F8F8F2",
+    "secondary": "#C6C6C2",
+    "response": "#F8F8F2"
+  },
+  "background": {
+    "primary": "#22212C",
+    "diff": {
+      "added": "#354c3b",
+      "removed": "#4d373b"
+    }
+  },
+  "border": {
+    "default": "#2A2935",
+    "focused": "#9580FF"
+  },
+  "ui": {
+    "comment": "#7970A9",
+    "symbol": "#C6C6C2",
+    "gradient": ["#9580FF", "#FF80BF", "#80FFEA"]
+  },
+  "Background": "#22212C",
+  "Foreground": "#F8F8F2",
+  "LightBlue": "#80FFEA",
+  "AccentBlue": "#FF80BF",
+  "AccentPurple": "#9580FF",
+  "AccentCyan": "#80FFEA",
+  "AccentGreen": "#FFCA80",
+  "AccentYellow": "#8AFF80",
+  "AccentRed": "#FF9580",
+  "DiffAdded": "#354c3b",
+  "DiffRemoved": "#4d373b",
+  "Comment": "#7970A9",
+  "Gray": "#C6C6C2",
+  "DarkGray": "#1B1A23",
+  "GradientColors": ["#9580FF", "#FF80BF", "#80FFEA"]
+}

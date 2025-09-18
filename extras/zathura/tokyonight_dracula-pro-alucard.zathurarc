@@ -1,0 +1,38 @@
+# Tokyonight color theme for Zathura
+# Swaps Foreground for Background to get a light version if the user prefers
+#
+# Tokyonight color theme
+#
+set notification-error-bg "#CB3A2A"
+set notification-error-fg "#1F1F1F"
+set notification-warning-bg "#846E15"
+set notification-warning-fg "#CFCFDE"
+set notification-bg "#F5F5F5"
+set notification-fg "#1F1F1F"
+set completion-bg "#F5F5F5"
+set completion-fg "#2C2B31"
+set completion-group-bg "#F5F5F5"
+set completion-group-fg "#2C2B31"
+set completion-highlight-bg "#CFCFDE"
+set completion-highlight-fg "#1F1F1F"
+set index-bg "#F5F5F5"
+set index-fg "#1F1F1F"
+set index-active-bg "#CFCFDE"
+set index-active-fg "#1F1F1F"
+set inputbar-bg "#F5F5F5"
+set inputbar-fg "#1F1F1F"
+set statusbar-bg "#F5F5F5"
+set statusbar-fg "#1F1F1F"
+set highlight-color "#846E15"
+set highlight-active-color "#14710A"
+set default-bg "#F5F5F5"
+set default-fg "#1F1F1F"
+set render-loading true
+set render-loading-fg "#F5F5F5"
+set render-loading-bg "#1F1F1F"
+#
+# Recolor mode settings
+# <C-r> to switch modes
+#
+set recolor-lightcolor "#F5F5F5"
+set recolor-darkcolor "#1F1F1F"

@@ -1,0 +1,36 @@
+style:
+  name: tokyonight_dracula-pro-alucard
+  body:
+    fgColor: '#1F1F1F'
+    bgColor: '#FFFFFF'
+    secondaryTextColor: '#2C2B31'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#CFCFDE'
+  stat_table:
+    keyFgColor: '#846E15'
+    valueFgColor: '#1F1F1F'
+    logoColor: '#846E15'
+  proc_table:
+    fgColor: '#644AC9'
+    fgWarning: '#846E15'
+    fgPending: '#C4C4C4'
+    fgCompleted: '#14710A'
+    fgError: '#A22E22'
+    headerFgColor: '#1F1F1F'
+  help:
+    fgColor: '#036A96'
+    keyColor: '#1F1F1F'
+    hlColor: '#14710A'
+    categoryFgColor: '#7862D0'
+  dialog:
+    fgColor: '#036A96'
+    bgColor: '#c4c4c4'
+    contrastBgColor: '#F5F5F5'
+    attentionBgColor: '#A22E22'
+    buttonFgColor: '#c4c4c4'
+    buttonBgColor: '#E8E8E8'
+    buttonFocusFgColor: '#c4c4c4'
+    buttonFocusBgColor: '#644AC9'
+    labelFgColor: '#846E15'
+    fieldFgColor: '#c4c4c4'
+    fieldBgColor: '#C4C4C4'

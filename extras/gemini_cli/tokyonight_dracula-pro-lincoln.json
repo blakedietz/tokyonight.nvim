@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Night Dracula Pro Lincoln",
+  "type": "custom",
+  "text": {
+    "primary": "#F8F8F2",
+    "secondary": "#C6C6C2",
+    "response": "#F8F8F2"
+  },
+  "background": {
+    "primary": "#2C2A21",
+    "diff": {
+      "added": "#3d5332",
+      "removed": "#543d32"
+    }
+  },
+  "border": {
+    "default": "#353329",
+    "focused": "#9580FF"
+  },
+  "ui": {
+    "comment": "#A99F70",
+    "symbol": "#C6C6C2",
+    "gradient": ["#9580FF", "#FF80BF", "#80FFEA"]
+  },
+  "Background": "#2C2A21",
+  "Foreground": "#F8F8F2",
+  "LightBlue": "#80FFEA",
+  "AccentBlue": "#FF80BF",
+  "AccentPurple": "#9580FF",
+  "AccentCyan": "#80FFEA",
+  "AccentGreen": "#FFCA80",
+  "AccentYellow": "#8AFF80",
+  "AccentRed": "#FF9580",
+  "DiffAdded": "#3d5332",
+  "DiffRemoved": "#543d32",
+  "Comment": "#A99F70",
+  "Gray": "#C6C6C2",
+  "DarkGray": "#23221A",
+  "GradientColors": ["#9580FF", "#FF80BF", "#80FFEA"]
+}

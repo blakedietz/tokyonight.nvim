@@ -1,0 +1,23 @@
+! TokyoNight colors for Xresources
+
+*background: #F5F5F5
+*foreground: #1F1F1F
+
+*color0: #c4c4c4
+*color1: #CB3A2A
+*color2: #14710A
+*color3: #846E15
+*color4: #644AC9
+*color5: #A3144D
+*color6: #036A96
+*color7: #2C2B31
+
+*color8: #CFCFDE
+*color9: #CB3A2A
+*color10: #14710A
+*color11: #846E15
+*color12: #644AC9
+*color13: #A3144D
+*color14: #036A96
+*color15: #1F1F1F
+ 

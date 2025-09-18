@@ -1,0 +1,18 @@
+# Import this theme as follows:
+# 1. Create a new profile for GNOME Terminal
+# 2. Copy the UUID of the new profile (bottom right corner of the preferences window)
+# 3. Replace <PROFILE_UUID> below with the copied UUID
+# 4. Execute `dconf load /org/gnome/terminal/legacy/profiles:/ < tokyonight_dracula-pro-buffy.dconf`
+
+[:<PROFILE_UUID>]
+background-color='rgb(42, 33, 44)'
+cursor-background-color='rgb(248, 248, 242)'
+cursor-colors-set=true
+cursor-foreground-color='rgb(42, 33, 44)'
+foreground-color='rgb(248, 248, 242)'
+highlight-background-color='rgb(248, 248, 242)'
+highlight-colors-set=true
+highlight-foreground-color='rgb(42, 33, 44)'
+palette=['rgb(84, 65, 88)', 'rgb(255, 149, 128)', 'rgb(138, 255, 128)', 'rgb(255, 255, 128)', 'rgb(149, 128, 255)', 'rgb(255, 128, 191)', 'rgb(128, 255, 234)', 'rgb(248, 248, 242)', 'rgb(84, 65, 88)', 'rgb(255, 149, 128)', 'rgb(138, 255, 128)', 'rgb(255, 255, 128)', 'rgb(149, 128, 255)', 'rgb(255, 128, 191)', 'rgb(128, 255, 234)', 'rgb(248, 248, 242)']
+use-theme-colors=false
+visible-name='Tokyo Night Dracula Pro Buffy'

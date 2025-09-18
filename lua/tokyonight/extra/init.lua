@@ -65,6 +65,13 @@ function M.setup()
     night = "",
     day = " Day",
     moon = " Moon",
+    ["dracula-pro"] = " Dracula Pro",
+    ["dracula-pro-blade"] = " Dracula Pro Blade",
+    ["dracula-pro-buffy"] = " Dracula Pro Buffy",
+    ["dracula-pro-lincoln"] = " Dracula Pro Lincoln",
+    ["dracula-pro-morbius"] = " Dracula Pro Morbius",
+    ["dracula-pro-van-helsing"] = " Dracula Pro Van Helsing",
+    ["dracula-pro-alucard"] = " Dracula Pro Alucard",
   }
 
   ---@type string[]

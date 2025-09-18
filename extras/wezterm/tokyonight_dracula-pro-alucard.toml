@@ -1,0 +1,45 @@
+[colors]
+foreground = "#1F1F1F"
+background = "#F5F5F5"
+cursor_bg = "#1F1F1F"
+cursor_border = "#1F1F1F"
+cursor_fg = "#F5F5F5"
+selection_bg = "#b3abd3"
+selection_fg = "#1F1F1F"
+split = "#644AC9"
+compose_cursor = "#A34D14"
+scrollbar_thumb = "#E8E8E8"
+
+ansi = ["#c4c4c4", "#CB3A2A", "#14710A", "#846E15", "#644AC9", "#A3144D", "#036A96", "#2C2B31"]
+brights = ["#CFCFDE", "#ed2f00", "#107f00", "#947a00", "#714eef", "#be0057", "#0077a8", "#1F1F1F"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#FFFFFF"
+background = "#F5F5F5"
+
+[colors.tab_bar.active_tab]
+fg_color = "#FFFFFF"
+bg_color = "#644AC9"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#C4C4C4"
+bg_color = "#E8E8E8"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#644AC9"
+bg_color = "#E8E8E8"
+# intensity = "Bold"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#644AC9"
+bg_color = "#F5F5F5"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#644AC9"
+bg_color = "#F5F5F5"
+
+[metadata]
+aliases = []
+author = "folke"
+name = "tokyonight_dracula-pro-alucard"

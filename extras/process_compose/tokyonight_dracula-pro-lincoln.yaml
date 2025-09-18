@@ -1,0 +1,36 @@
+style:
+  name: tokyonight_dracula-pro-lincoln
+  body:
+    fgColor: '#F8F8F2'
+    bgColor: '#23221A'
+    secondaryTextColor: '#C6C6C2'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#585441'
+  stat_table:
+    keyFgColor: '#FFFF80'
+    valueFgColor: '#F8F8F2'
+    logoColor: '#FFFF80'
+  proc_table:
+    fgColor: '#9580FF'
+    fgWarning: '#FFFF80'
+    fgPending: '#67624C'
+    fgCompleted: '#8AFF80'
+    fgError: '#CC7766'
+    headerFgColor: '#F8F8F2'
+  help:
+    fgColor: '#80FFEA'
+    keyColor: '#F8F8F2'
+    hlColor: '#8AFF80'
+    categoryFgColor: '#AA99FF'
+  dialog:
+    fgColor: '#80FFEA'
+    bgColor: '#23221a'
+    contrastBgColor: '#2C2A21'
+    attentionBgColor: '#CC7766'
+    buttonFgColor: '#23221a'
+    buttonBgColor: '#353329'
+    buttonFocusFgColor: '#23221a'
+    buttonFocusBgColor: '#9580FF'
+    labelFgColor: '#FFFF80'
+    fieldFgColor: '#23221a'
+    fieldBgColor: '#67624C'

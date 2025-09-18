@@ -1,0 +1,36 @@
+style:
+  name: tokyonight_dracula-pro-buffy
+  body:
+    fgColor: '#F8F8F2'
+    bgColor: '#221A23'
+    secondaryTextColor: '#C6C6C2'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#544158'
+  stat_table:
+    keyFgColor: '#FFFF80'
+    valueFgColor: '#F8F8F2'
+    logoColor: '#FFFF80'
+  proc_table:
+    fgColor: '#9580FF'
+    fgWarning: '#FFFF80'
+    fgPending: '#624C67'
+    fgCompleted: '#8AFF80'
+    fgError: '#CC7766'
+    headerFgColor: '#F8F8F2'
+  help:
+    fgColor: '#80FFEA'
+    keyColor: '#F8F8F2'
+    hlColor: '#8AFF80'
+    categoryFgColor: '#AA99FF'
+  dialog:
+    fgColor: '#80FFEA'
+    bgColor: '#221a23'
+    contrastBgColor: '#2A212C'
+    attentionBgColor: '#CC7766'
+    buttonFgColor: '#221a23'
+    buttonBgColor: '#332935'
+    buttonFocusFgColor: '#221a23'
+    buttonFocusBgColor: '#9580FF'
+    labelFgColor: '#FFFF80'
+    fieldFgColor: '#221a23'
+    fieldBgColor: '#624C67'

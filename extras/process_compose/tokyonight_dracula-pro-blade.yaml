@@ -1,0 +1,36 @@
+style:
+  name: tokyonight_dracula-pro-blade
+  body:
+    fgColor: '#F8F8F2'
+    bgColor: '#1A2322'
+    secondaryTextColor: '#C6C6C2'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#415854'
+  stat_table:
+    keyFgColor: '#FFFF80'
+    valueFgColor: '#F8F8F2'
+    logoColor: '#FFFF80'
+  proc_table:
+    fgColor: '#9580FF'
+    fgWarning: '#FFFF80'
+    fgPending: '#4C6762'
+    fgCompleted: '#8AFF80'
+    fgError: '#CC7766'
+    headerFgColor: '#F8F8F2'
+  help:
+    fgColor: '#80FFEA'
+    keyColor: '#F8F8F2'
+    hlColor: '#8AFF80'
+    categoryFgColor: '#AA99FF'
+  dialog:
+    fgColor: '#80FFEA'
+    bgColor: '#1a2322'
+    contrastBgColor: '#212C2A'
+    attentionBgColor: '#CC7766'
+    buttonFgColor: '#1a2322'
+    buttonBgColor: '#2A3633'
+    buttonFocusFgColor: '#1a2322'
+    buttonFocusBgColor: '#9580FF'
+    labelFgColor: '#FFFF80'
+    fieldFgColor: '#1a2322'
+    fieldBgColor: '#4C6762'

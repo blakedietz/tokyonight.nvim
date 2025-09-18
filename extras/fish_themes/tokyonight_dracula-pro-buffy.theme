@@ -1,0 +1,25 @@
+# TokyoNight
+
+# Syntax Highlighting Colors
+fish_color_normal F8F8F2
+fish_color_command 80FFEA
+fish_color_keyword FF80BF
+fish_color_quote FFFF80
+fish_color_redirection F8F8F2
+fish_color_end FFCA80
+fish_color_option FF80BF
+fish_color_error FF9580
+fish_color_param 9580FF
+fish_color_comment 9F70A9
+fish_color_selection --background=483d6c
+fish_color_search_match --background=483d6c
+fish_color_operator 8AFF80
+fish_color_escape FF80BF
+fish_color_autosuggestion 9F70A9
+
+# Completion Pager Colors
+fish_pager_color_progress 9F70A9
+fish_pager_color_prefix 80FFEA
+fish_pager_color_completion F8F8F2
+fish_pager_color_description 9F70A9
+fish_pager_color_selected_background --background=483d6c

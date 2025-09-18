@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Night Dracula Pro Van Helsing",
+  "type": "custom",
+  "text": {
+    "primary": "#F8F8F2",
+    "secondary": "#C6C6C2",
+    "response": "#F8F8F2"
+  },
+  "background": {
+    "primary": "#0B0D0F",
+    "diff": {
+      "added": "#243d25",
+      "removed": "#3b2825"
+    }
+  },
+  "border": {
+    "default": "#131518",
+    "focused": "#9580FF"
+  },
+  "ui": {
+    "comment": "#708CA9",
+    "symbol": "#C6C6C2",
+    "gradient": ["#9580FF", "#FF80BF", "#80FFEA"]
+  },
+  "Background": "#0B0D0F",
+  "Foreground": "#F8F8F2",
+  "LightBlue": "#80FFEA",
+  "AccentBlue": "#FF80BF",
+  "AccentPurple": "#9580FF",
+  "AccentCyan": "#80FFEA",
+  "AccentGreen": "#FFCA80",
+  "AccentYellow": "#8AFF80",
+  "AccentRed": "#FF9580",
+  "DiffAdded": "#243d25",
+  "DiffRemoved": "#3b2825",
+  "Comment": "#708CA9",
+  "Gray": "#C6C6C2",
+  "DarkGray": "#090A0C",
+  "GradientColors": ["#9580FF", "#FF80BF", "#80FFEA"]
+}

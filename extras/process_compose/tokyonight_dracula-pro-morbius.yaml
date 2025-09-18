@@ -1,0 +1,36 @@
+style:
+  name: tokyonight_dracula-pro-morbius
+  body:
+    fgColor: '#F8F8F2'
+    bgColor: '#231A1B'
+    secondaryTextColor: '#C6C6C2'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#584145'
+  stat_table:
+    keyFgColor: '#FFFF80'
+    valueFgColor: '#F8F8F2'
+    logoColor: '#FFFF80'
+  proc_table:
+    fgColor: '#9580FF'
+    fgWarning: '#FFFF80'
+    fgPending: '#674C50'
+    fgCompleted: '#8AFF80'
+    fgError: '#CC7766'
+    headerFgColor: '#F8F8F2'
+  help:
+    fgColor: '#80FFEA'
+    keyColor: '#F8F8F2'
+    hlColor: '#8AFF80'
+    categoryFgColor: '#AA99FF'
+  dialog:
+    fgColor: '#80FFEA'
+    bgColor: '#231a1b'
+    contrastBgColor: '#2C2122'
+    attentionBgColor: '#CC7766'
+    buttonFgColor: '#231a1b'
+    buttonBgColor: '#352932'
+    buttonFocusFgColor: '#231a1b'
+    buttonFocusBgColor: '#9580FF'
+    labelFgColor: '#FFFF80'
+    fieldFgColor: '#231a1b'
+    fieldBgColor: '#674C50'

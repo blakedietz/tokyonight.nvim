@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Tokyo Night Dracula Pro Buffy",
+  "colors": {
+    "accent": "#9580FF",
+    "border": "#6fd3c4",
+    "borderAccent": "#80FFEA",
+    "borderMuted": "#221a23",
+    "success": "#66CCBB",
+    "error": "#CC7766",
+    "warning": "#FFFF80",
+    "muted": "#C6C6C2",
+    "dim": "#9F70A9",
+    "text": "",
+    "thinkingText": "#9F70A9",
+
+    "selectedBg": "#483d6c",
+    "userMessageBg": "#221A23",
+    "userMessageText": "",
+    "customMessageBg": "#221A23",
+    "customMessageText": "",
+    "customMessageLabel": "#9580FF",
+    "toolPendingBg": "#332935",
+    "toolSuccessBg": "#332935",
+    "toolErrorBg": "#32252f",
+    "toolTitle": "",
+    "toolOutput": "#C6C6C2",
+
+    "mdHeading": "#9580FF",
+    "mdLink": "#80FFEA",
+    "mdLinkUrl": "#9F70A9",
+    "mdCode": "#9580FF",
+    "mdCodeBlock": "#221A23",
+    "mdCodeBlockBorder": "#9F70A9",
+    "mdQuote": "#9F70A9",
+    "mdQuoteBorder": "#9F70A9",
+    "mdHr": "#FFCA80",
+    "mdListBullet": "#FFCA80",
+
+    "toolDiffAdded": "#3b4c3b",
+    "toolDiffRemoved": "#53373b",
+    "toolDiffContext": "#624C67",
+
+    "syntaxComment": "#9F70A9",
+    "syntaxKeyword": "#9580FF",
+    "syntaxFunction": "#9580FF",
+    "syntaxVariable": "#F8F8F2",
+    "syntaxString": "#8AFF80",
+    "syntaxNumber": "#FFCA80",
+    "syntaxType": "#80FFEA",
+    "syntaxOperator": "#AA99FF",
+    "syntaxPunctuation": "#AA99FF",
+
+    "thinkingOff": "#624C67",
+    "thinkingMinimal": "#9F70A9",
+    "thinkingLow": "#624C67",
+    "thinkingMedium": "#9580FF",
+    "thinkingHigh": "#FF80BF",
+    "thinkingXhigh": "#9580FF",
+
+    "bashMode": "#FFCA80"
+  }
+}
